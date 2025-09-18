@@ -1,0 +1,3 @@
+cd C:\Users\HP-840 G4\eclipse-workspace\OpenCart
+
+C:\Users\HP-840 G4\eclipse-workspace\OpenCart mvn test

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T12:33:42 IST" name="Suite" finished-at="2025-09-08T12:34:50 IST" duration-ms="67253">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_AccountRegisteration.AccountRegister()[pri:0, instance:testCases.TC001_AccountRegisteration@6063d80a]" name="AccountRegister" class="testCases.TC001_AccountRegisteration"/>
+        <method signature="TC002_Login.AccountLogin()[pri:0, instance:testCases.TC002_Login@2755d705]" name="AccountLogin" class="testCases.TC002_Login"/>
+        <method signature="TC003_Forgot_PW.ForgotPW()[pri:0, instance:testCases.TC003_Forgot_PW@56db847e]" name="ForgotPW" class="testCases.TC003_Forgot_PW"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC001_AccountRegisteration.AccountRegister()[pri:0, instance:testCases.TC001_AccountRegisteration@6063d80a]" name="AccountRegister" class="testCases.TC001_AccountRegisteration"/>
+        <method signature="TC002_Login.AccountLogin()[pri:0, instance:testCases.TC002_Login@2755d705]" name="AccountLogin" class="testCases.TC002_Login"/>
+        <method signature="TC003_Forgot_PW.ForgotPW()[pri:0, instance:testCases.TC003_Forgot_PW@56db847e]" name="ForgotPW" class="testCases.TC003_Forgot_PW"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC003_Forgot_PW.ForgotPW()[pri:0, instance:testCases.TC003_Forgot_PW@56db847e]" name="ForgotPW" class="testCases.TC003_Forgot_PW"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2025-09-08T12:33:42 IST" name="Test" finished-at="2025-09-08T12:34:50 IST" duration-ms="67253">
+      <class name="testCases.TC003_Forgot_PW">
+        <test-method is-config="true" signature="beforeclass(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_Forgot_PW@56db847e]" started-at="2025-09-08T12:34:39 IST" name="beforeclass" finished-at="2025-09-08T12:34:44 IST" duration-ms="4868" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method signature="ForgotPW()[pri:0, instance:testCases.TC003_Forgot_PW@56db847e]" started-at="2025-09-08T12:34:44 IST" name="ForgotPW" finished-at="2025-09-08T12:34:49 IST" duration-ms="4978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ForgotPW -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:testCases.TC003_Forgot_PW@56db847e]" started-at="2025-09-08T12:34:49 IST" name="afterclass" finished-at="2025-09-08T12:34:50 IST" duration-ms="570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+      </class> <!-- testCases.TC003_Forgot_PW -->
+      <class name="testCases.TC001_AccountRegisteration">
+        <test-method is-config="true" signature="beforeclass(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegisteration@6063d80a]" started-at="2025-09-08T12:33:43 IST" name="beforeclass" finished-at="2025-09-08T12:33:55 IST" duration-ms="12704" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method signature="AccountRegister()[pri:0, instance:testCases.TC001_AccountRegisteration@6063d80a]" started-at="2025-09-08T12:33:55 IST" name="AccountRegister" finished-at="2025-09-08T12:34:13 IST" duration-ms="17286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AccountRegister -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:testCases.TC001_AccountRegisteration@6063d80a]" started-at="2025-09-08T12:34:13 IST" name="afterclass" finished-at="2025-09-08T12:34:14 IST" duration-ms="906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+      </class> <!-- testCases.TC001_AccountRegisteration -->
+      <class name="testCases.TC002_Login">
+        <test-method is-config="true" signature="beforeclass(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_Login@2755d705]" started-at="2025-09-08T12:34:14 IST" name="beforeclass" finished-at="2025-09-08T12:34:24 IST" duration-ms="10857" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method signature="AccountLogin()[pri:0, instance:testCases.TC002_Login@2755d705]" started-at="2025-09-08T12:34:24 IST" name="AccountLogin" finished-at="2025-09-08T12:34:37 IST" duration-ms="12209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AccountLogin -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:testCases.TC002_Login@2755d705]" started-at="2025-09-08T12:34:37 IST" name="afterclass" finished-at="2025-09-08T12:34:39 IST" duration-ms="2505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+      </class> <!-- testCases.TC002_Login -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

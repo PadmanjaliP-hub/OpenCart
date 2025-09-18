@@ -1,0 +1,5 @@
+12:34:45:282 [main] INFO  testCases.TC003_Forgot_PW - ***Clicked MyAccount Button***
+12:34:46:394 [main] INFO  testCases.TC003_Forgot_PW - ***Cicked Login Button***
+12:34:47:746 [main] INFO  testCases.TC003_Forgot_PW - ***Entered all details***
+12:34:49:434 [main] INFO  testCases.TC003_Forgot_PW - ***Clicked Submit***
+12:34:49:583 [main] INFO  testCases.TC003_Forgot_PW - ***Ended TC003***

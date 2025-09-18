@@ -1,0 +1,72 @@
+12:25:40:582 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml
+
+12:25:40:775 [main] INFO  testCases.TC001_AccountRegisteration - ***Starting TC001***
+12:25:40:822 [main] ERROR testCases.TC001_AccountRegisteration - Test Failed
+12:25:40:822 [main] DEBUG testCases.TC001_AccountRegisteration - Debug logs
+12:25:40:872 [main] INFO  testCases.TC002_Login - ***Starting TC002***
+12:25:40:873 [main] ERROR testCases.TC002_Login - Test Failed
+12:25:40:874 [main] DEBUG testCases.TC002_Login - Debug logs
+12:25:40:893 [main] INFO  testCases.TC003_Forgot_PW - ***Started TC003***
+12:25:40:899 [main] ERROR testCases.TC003_Forgot_PW - Test failed
+12:25:40:899 [main] DEBUG testCases.TC003_Forgot_PW - Debug logs
+12:29:36:548 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml"
+12:29:36:911 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml
+
+12:29:37:042 [main] INFO  testCases.TC001_AccountRegisteration - ***Starting TC001***
+12:29:37:072 [main] ERROR testCases.TC001_AccountRegisteration - Test Failed
+12:29:37:073 [main] DEBUG testCases.TC001_AccountRegisteration - Debug logs
+12:29:37:120 [main] INFO  testCases.TC002_Login - ***Starting TC002***
+12:29:37:122 [main] ERROR testCases.TC002_Login - Test Failed
+12:29:37:122 [main] DEBUG testCases.TC002_Login - Debug logs
+12:29:37:162 [main] INFO  testCases.TC003_Forgot_PW - ***Started TC003***
+12:29:37:163 [main] ERROR testCases.TC003_Forgot_PW - Test failed
+12:29:37:163 [main] DEBUG testCases.TC003_Forgot_PW - Debug logs
+12:31:52:057 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml"
+12:31:53:542 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml
+
+12:31:54:309 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml"
+12:31:54:408 [main] INFO  testCases.TC001_AccountRegisteration - ***Starting TC001***
+12:31:54:500 [main] ERROR testCases.TC001_AccountRegisteration - Test Failed
+12:31:54:501 [main] DEBUG testCases.TC001_AccountRegisteration - Debug logs
+12:31:54:607 [main] INFO  testCases.TC002_Login - ***Starting TC002***
+12:31:54:608 [main] ERROR testCases.TC002_Login - Test Failed
+12:31:54:609 [main] DEBUG testCases.TC002_Login - Debug logs
+12:31:54:676 [main] INFO  testCases.TC003_Forgot_PW - ***Started TC003***
+12:31:54:678 [main] ERROR testCases.TC003_Forgot_PW - Test failed
+12:31:54:678 [main] DEBUG testCases.TC003_Forgot_PW - Debug logs
+12:31:56:062 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml
+
+12:31:56:563 [main] INFO  testCases.TC001_AccountRegisteration - ***Starting TC001***
+12:31:56:708 [main] ERROR testCases.TC001_AccountRegisteration - Test Failed
+12:31:56:708 [main] DEBUG testCases.TC001_AccountRegisteration - Debug logs
+12:31:57:089 [main] INFO  testCases.TC002_Login - ***Starting TC002***
+12:31:57:091 [main] ERROR testCases.TC002_Login - Test Failed
+12:31:57:091 [main] DEBUG testCases.TC002_Login - Debug logs
+12:31:57:213 [main] INFO  testCases.TC003_Forgot_PW - ***Started TC003***
+12:31:57:214 [main] ERROR testCases.TC003_Forgot_PW - Test failed
+12:31:57:214 [main] DEBUG testCases.TC003_Forgot_PW - Debug logs
+12:33:25:404 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml"
+12:33:27:231 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml
+
+12:33:41:442 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml"
+12:33:42:883 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP-840 G4\eclipse-workspace\OpenCart\testng.xml
+
+12:33:55:950 [main] INFO  testCases.TC001_AccountRegisteration - ***Starting TC001***
+12:33:57:888 [main] INFO  testCases.TC001_AccountRegisteration - ***Clicked MyAccount Button***
+12:33:59:690 [main] INFO  testCases.TC001_AccountRegisteration - ***Clicked Register Button***
+12:34:03:167 [main] INFO  testCases.TC001_AccountRegisteration - ***Entered all details***
+12:34:04:627 [main] INFO  testCases.TC001_AccountRegisteration - ***Clicked Submit***
+12:34:13:204 [main] INFO  testCases.TC001_AccountRegisteration - ***Ended TC001***
+12:34:24:998 [main] INFO  testCases.TC002_Login - ***Starting TC002***
+12:34:25:458 [main] INFO  testCases.TC002_Login - ***Clicked MyAccout Button***
+12:34:26:609 [main] INFO  testCases.TC002_Login - ***Clicked Loin Button***
+12:34:27:848 [main] INFO  testCases.TC002_Login - ***Entered all details***
+12:34:29:518 [main] INFO  testCases.TC002_Login - ***Clicked Login Button***
+12:34:37:204 [main] INFO  testCases.TC002_Login - ***Ended Tc002***
+12:34:44:610 [main] INFO  testCases.TC003_Forgot_PW - ***Started TC003***
